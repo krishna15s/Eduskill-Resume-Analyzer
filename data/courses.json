@@ -1,0 +1,98 @@
+{
+  "Python": {
+    "title": "Learn Python",
+    "url": "https://docs.python.org/3/tutorial/"
+  },
+  "Flask": {
+    "title": "Learn Flask",
+    "url": "https://flask.palletsprojects.com/"
+  },
+  "Django": {
+    "title": "Learn Django",
+    "url": "https://docs.djangoproject.com/"
+  },
+  "SQL": {
+    "title": "Learn SQL",
+    "url": "https://sqlbolt.com/"
+  },
+  "Git": {
+    "title": "Learn Git",
+    "url": "https://git-scm.com/book"
+  },
+  "REST API": {
+    "title": "Learn REST API",
+    "url": "https://restfulapi.net/"
+  },
+  "HTML": {
+    "title": "Learn HTML",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTML"
+  },
+  "CSS": {
+    "title": "Learn CSS",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/CSS"
+  },
+  "JavaScript": {
+    "title": "Learn JavaScript",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+  },
+  "Bootstrap": {
+    "title": "Learn Bootstrap",
+    "url": "https://getbootstrap.com/docs/"
+  },
+  "React": {
+    "title": "Learn React",
+    "url": "https://react.dev/learn"
+  },
+  "Excel": {
+    "title": "Learn Excel",
+    "url": "https://support.microsoft.com/excel"
+  },
+  "pandas": {
+    "title": "Learn pandas",
+    "url": "https://pandas.pydata.org/docs/"
+  },
+  "NumPy": {
+    "title": "Learn NumPy",
+    "url": "https://numpy.org/learn/"
+  },
+  "Power BI": {
+    "title": "Learn Power BI",
+    "url": "https://learn.microsoft.com/power-bi/"
+  },
+  "Statistics": {
+    "title": "Learn Statistics",
+    "url": "https://www.khanacademy.org/math/statistics-probability"
+  },
+  "Matplotlib": {
+    "title": "Learn Matplotlib",
+    "url": "https://matplotlib.org/stable/tutorials/"
+  },
+  "Java": {
+    "title": "Learn Java",
+    "url": "https://dev.java/learn/"
+  },
+  "Spring Boot": {
+    "title": "Learn Spring Boot",
+    "url": "https://spring.io/guides"
+  },
+  "OOP": {
+    "title": "Learn OOP",
+    "url": "https://dev.java/learn/oop/"
+  },
+  "Data Structures": {
+    "title": "Learn Data Structures",
+    "url": "https://www.geeksforgeeks.org/data-structures/"
+  },
+  "MySQL": {
+    "title": "Learn MySQL",
+    "url": "https://dev.mysql.com/doc/"
+  },
+  "scikit-learn": {
+    "title": "Learn scikit-learn",
+    "url": "https://scikit-learn.org/stable/getting_started.html"
+  },
+  "Machine Learning": {
+    "title": "Learn Machine Learning",
+    "url": "https://developers.google.com/machine-learning/crash-course"
+  }
+}

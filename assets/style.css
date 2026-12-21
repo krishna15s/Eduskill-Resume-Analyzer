@@ -1,0 +1,6 @@
+.hero { background: #1f2a5c; color: #fff; padding: 1.2rem 1.5rem; border-radius: 12px; margin-bottom: 1rem; }
+.hero h1 { color: #fff; margin: 0; padding: 0; font-size: 1.8rem; }
+.hero p { margin: .3rem 0 0; opacity: .85; }
+.badge { display: inline-block; padding: 4px 12px; margin: 0 6px 6px 0; border-radius: 20px; font-size: .9rem; }
+.badge.good { background: #d9f2e3; color: #14532d; }
+.badge.gap { background: #fdecc8; color: #713f12; }

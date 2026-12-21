@@ -1,0 +1,52 @@
+{
+  "Python Developer": [
+    "Python",
+    "Flask",
+    "Django",
+    "SQL",
+    "Git",
+    "REST API",
+    "HTML",
+    "CSS"
+  ],
+  "Data Analyst": [
+    "Python",
+    "SQL",
+    "Excel",
+    "pandas",
+    "NumPy",
+    "Power BI",
+    "Statistics",
+    "Matplotlib"
+  ],
+  "Web Developer": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "Bootstrap",
+    "React",
+    "Git",
+    "SQL",
+    "REST API"
+  ],
+  "Java Developer": [
+    "Java",
+    "Spring Boot",
+    "SQL",
+    "Git",
+    "OOP",
+    "REST API",
+    "Data Structures",
+    "MySQL"
+  ],
+  "Machine Learning Intern": [
+    "Python",
+    "scikit-learn",
+    "pandas",
+    "NumPy",
+    "Statistics",
+    "SQL",
+    "Machine Learning",
+    "Git"
+  ]
+}

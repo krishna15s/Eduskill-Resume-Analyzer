@@ -1,0 +1,21 @@
+Asha Patil
+asha.patil@example.com | 9876543210
+linkedin.com/in/asha-example | github.com/asha-example
+
+Objective
+Computer science student looking for an entry-level Python developer role.
+
+Education
+B.Sc. Computer Science, Example College, 2027
+
+Skills
+Python, Flask, SQL, HTML, CSS, Git
+
+Projects
+Library Management System
+- Built a Flask web app with SQLite for 200 students.
+- Designed the database and implemented role-based login.
+- Automated fine calculation and reduced manual work by 40%.
+
+Certifications
+Python Basics course
